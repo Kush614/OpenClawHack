@@ -1,0 +1,28 @@
+# Environment variables
+.env
+.env.local
+
+# Large media files
+*.mp4
+*.mov
+*.avi
+*.png
+*.jpg
+*.jpeg
+!start.png
+!end.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+*.txt
+!clips_list.txt
